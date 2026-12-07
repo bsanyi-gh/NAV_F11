@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <schema xmlns="http://www.w3.org/2001/XMLSchema"
         xmlns:meta="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
-        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_F11/1.9.0"
+        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_F11/1.10.0"
         xmlns:xs="http://www.w3.org/2001/XMLSchema"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_F11/1.9.0">
+        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_F11/1.10.0">
    <import namespace="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
            schemaLocation="form_xsd_metaschema.xsd"/>
    <element name="Doc_NAV_F11"
@@ -154,8 +154,8 @@
          <documentation>Felhasználás helye, valamint az ott használni kívánt bizonylatok mennyisége</documentation>
       </annotation>
       <all>
-         <element name="Chain_120018"
-                  type="tns:Chain_NAV_F11_120018_Type"
+         <element name="Chain_120034"
+                  type="tns:Chain_NAV_F11_120034_Type"
                   minOccurs="0"
                   meta:metaType="ChainMetaType">
             <annotation>
@@ -164,19 +164,19 @@
          </element>
       </all>
    </complexType>
-   <complexType name="Chain_NAV_F11_120018_Type">
+   <complexType name="Chain_NAV_F11_120034_Type">
       <annotation>
          <documentation>Felhasználás helye, valamint az ott használni kívánt bizonylatok mennyisége</documentation>
       </annotation>
       <sequence>
-         <element name="Chain_elem" minOccurs="0" maxOccurs="99">
+         <element name="Chain_elem" minOccurs="0" maxOccurs="3267">
             <annotation>
                <documentation>Lánc ismétlődő elemei</documentation>
             </annotation>
             <complexType>
                <sequence>
-                  <element name="FieldGroup_120019"
-                           type="tns:FieldGroup_NAV_F11_120019_Type"
+                  <element name="FieldGroup_120036"
+                           type="tns:FieldGroup_NAV_F11_120036_Type"
                            minOccurs="1"
                            meta:metaType="FieldGroupMetaType">
                      <annotation>
@@ -360,7 +360,7 @@
                   type="xs:date"
                   meta:metaType="FieldMetaType">
             <annotation>
-               <documentation>Felhasználási időszak: (BTOL)</documentation>
+               <documentation>Felhaszn. időszak (-tól) (BTOL)</documentation>
             </annotation>
          </element>
          <element name="Field_0A0001E0001SA"
@@ -368,7 +368,7 @@
                   type="xs:date"
                   meta:metaType="FieldMetaType">
             <annotation>
-               <documentation>(BIG)</documentation>
+               <documentation>Felhaszn. időszak (-ig) (BIG)</documentation>
             </annotation>
          </element>
       </all>
@@ -394,25 +394,11 @@
          </element>
       </all>
    </complexType>
-   <complexType name="FieldGroup_NAV_F11_120019_Type">
+   <complexType name="FieldGroup_NAV_F11_120036_Type">
       <annotation>
          <documentation>Felhasználás helye, valamint az ott használni kívánt bizonylatok mennyisége</documentation>
       </annotation>
       <all>
-         <element name="Field_0BXXXXB004A"
-                  minOccurs="0"
-                  meta:metaType="FieldMetaType">
-            <annotation>
-               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Lapszám: (LAP2)</documentation>
-            </annotation>
-            <simpleType>
-               <restriction base="string">
-                  <minLength value="1"/>
-                  <maxLength value="2"/>
-                  <pattern value="[0-9]+"/>
-               </restriction>
-            </simpleType>
-         </element>
          <element name="Field_0BXXXXB0001FA"
                   minOccurs="0"
                   meta:metaType="FieldMetaType">
